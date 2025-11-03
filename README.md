@@ -5,7 +5,7 @@
 - **NIM:** 312410251  
 - **Kelas:** TI 24 A2  
 - **Mata Kuliah:** Pemrograman Web 1  
-- **Dosen Pengampu:** Ahmad Turmudi Zy, S.Kom., M.Kom.  
+- **Dosen Pengampu:** Agung Nugroho, S.Kom., M.Kom  
 
 ## Judul Proyek
 ### Aplikasi Web Pemesanan Buku Sederhana
